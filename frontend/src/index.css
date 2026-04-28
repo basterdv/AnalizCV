@@ -1,0 +1,26 @@
+/* frontend/src/index.css */
+body {
+  background: radial-gradient(circle at top right, #1a0b2e 0%, #09090b 100%);
+  color: #fff;
+  min-height: 100vh;
+}
+
+.ant-card {
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.ant-card:hover {
+  transform: translateY(-5px);
+  border-color: #722ed1 !important;
+}
+
+/* Кастомный скроллбар в стиле киберпанк */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #722ed1;
+  border-radius: 10px;
+}

@@ -1,0 +1,14 @@
+[project]
+name = "analiz-cv"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.136.0",
+    "openai>=2.32.0",
+    "pydantic>=2.13.3",
+    "pydantic-settings>=2.14.0",
+    "pypdf>=6.10.2",
+    "python-multipart>=0.0.26",
+    "uvicorn>=0.46.0",
+]
